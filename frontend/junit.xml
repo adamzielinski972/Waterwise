@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="jest tests" tests="3" failures="0" errors="0" time="2.244">
+  <testsuite name="undefined" errors="0" failures="0" skipped="0" timestamp="2024-11-13T02:32:16" time="1.228" tests="3">
+    <testcase classname=" displays lake names correctly" name=" displays lake names correctly" time="0.109">
+    </testcase>
+    <testcase classname=" displays error message when fetch fails" name=" displays error message when fetch fails" time="0.019">
+    </testcase>
+    <testcase classname=" displays no lakes available message when no data is returned" name=" displays no lakes available message when no data is returned" time="0.017">
+    </testcase>
+  </testsuite>
+</testsuites>
